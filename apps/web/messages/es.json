@@ -1,0 +1,11 @@
+{
+  "Home": {
+    "title": "MartPOS Web",
+    "description": "Los componentes de Base UI y el tema Luma se comparten con la aplicación de escritorio.",
+    "sharedButton": "Botón compartido"
+  },
+  "Common": {
+    "language": "Idioma",
+    "toggleTheme": "Cambiar tema"
+  }
+}

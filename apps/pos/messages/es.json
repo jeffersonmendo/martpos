@@ -1,0 +1,13 @@
+{
+  "App": {
+    "title": "MartPOS Escritorio",
+    "description": "Los componentes de Base UI y el tema Luma se comparten con la aplicación web.",
+    "name": "Nombre",
+    "namePlaceholder": "Escribe un nombre...",
+    "greet": "Saludar"
+  },
+  "Common": {
+    "language": "Idioma",
+    "toggleTheme": "Cambiar tema"
+  }
+}

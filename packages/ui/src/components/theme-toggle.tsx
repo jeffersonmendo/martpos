@@ -3,7 +3,7 @@
 import { useTheme } from "next-themes";
 import { Button } from "@workspace/ui/components/button";
 
-export function ThemeToggle() {
+export function ThemeToggle({ label }: { label: string }) {
   const { resolvedTheme, setTheme } = useTheme();
 
   return (
@@ -12,7 +12,7 @@ export function ThemeToggle() {
       variant="outline"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
     >
-      Toggle theme
+      {label}
     </Button>
   );
 }

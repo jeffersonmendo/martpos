@@ -1,0 +1,11 @@
+{
+  "Home": {
+    "title": "MartPOS Web",
+    "description": "Base UI components and the Luma theme are shared with the desktop app.",
+    "sharedButton": "Shared Button"
+  },
+  "Common": {
+    "language": "Language",
+    "toggleTheme": "Toggle theme"
+  }
+}

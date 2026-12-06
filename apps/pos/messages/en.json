@@ -1,0 +1,13 @@
+{
+  "App": {
+    "title": "MartPOS Desktop",
+    "description": "Base UI components and the Luma theme are shared with the web app.",
+    "name": "Name",
+    "namePlaceholder": "Enter a name...",
+    "greet": "Greet"
+  },
+  "Common": {
+    "language": "Language",
+    "toggleTheme": "Toggle theme"
+  }
+}

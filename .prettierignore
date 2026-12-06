@@ -1,0 +1,15 @@
+node_modules/
+.pnpm-store/
+**/.next/
+**/dist/
+**/out/
+**/build/
+**/target/
+**/gen/
+**/next-env.d.ts
+**/*.tsbuildinfo
+pnpm-lock.yaml
+patches/
+supabase/
+apps/pos/src-tauri/
+apps/web/AGENTS.md

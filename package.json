@@ -4,7 +4,25 @@
   "packageManager": "pnpm@10.28.2",
   "scripts": {
     "build": "pnpm --filter web build && pnpm --filter ./apps/pos build",
-    "lint": "pnpm --filter web lint",
-    "typecheck": "pnpm --filter @workspace/ui typecheck && pnpm --filter web exec tsc --noEmit && pnpm --filter ./apps/pos exec tsc --noEmit"
-  }
+    "lint": "pnpm lint:js && pnpm lint:rust",
+    "typecheck": "pnpm --filter @workspace/ui typecheck && pnpm --filter web typecheck && pnpm --filter ./apps/pos typecheck",
+    "lint:js": "eslint . --max-warnings 0",
+    "lint:fix": "eslint . --fix --max-warnings 0",
+    "lint:rust": "pnpm --filter ./apps/pos lint:rust",
+    "format": "prettier --write . && pnpm --filter ./apps/pos format:rust",
+    "format:check": "prettier --check . && pnpm --filter ./apps/pos format:rust:check",
+    "check": "pnpm lint && pnpm typecheck && pnpm format:check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "16.5.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "license": "UNLICENSED"
 }

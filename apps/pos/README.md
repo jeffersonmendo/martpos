@@ -1,7 +1,9 @@
-# Tauri + React + Typescript
+# MartPOS Desktop
 
-This template should help get you started developing with Tauri, React and Typescript in Vite.
+The desktop experience for MartPOS, a point-of-sale application for retail
+businesses. The project is currently in its initial configuration phase.
 
-## Recommended IDE Setup
+The initial interface supports Spanish and English, with Spanish as the default,
+and offers light and dark appearance options.
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+Private and proprietary software. All rights reserved.

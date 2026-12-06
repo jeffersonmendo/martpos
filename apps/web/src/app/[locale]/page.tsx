@@ -9,9 +9,7 @@ export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center gap-6 p-8">
       <h1 className="text-3xl font-semibold">{t("title")}</h1>
-      <p className="text-center text-muted-foreground">
-        {t("description")}
-      </p>
+      <p className="text-center text-muted-foreground">{t("description")}</p>
       <Button>{t("sharedButton")}</Button>
       <ThemeToggle label={common("toggleTheme")} />
       <div className="w-full max-w-xs">

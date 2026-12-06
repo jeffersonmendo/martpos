@@ -1,8 +1,11 @@
 import { useTranslations } from "use-intl";
 import { Field, FieldLabel } from "@workspace/ui/components/field";
-import { NativeSelect, NativeSelectOption } from "@workspace/ui/components/native-select";
+import {
+  NativeSelect,
+  NativeSelectOption,
+} from "@workspace/ui/components/native-select";
 import { isLocale } from "../i18n/config";
-import { useAppLocale } from "../i18n/provider";
+import { useAppLocale } from "../i18n/context";
 
 export function LanguageSwitcher() {
   const { locale, setLocale } = useAppLocale();

@@ -1,11 +1,13 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { IntlProvider } from "use-intl";
-import { getInitialLocale, localeStorageKey, messages, type Locale } from "./config";
+import {
+  getInitialLocale,
+  localeStorageKey,
+  messages,
+  type Locale,
+} from "./config";
 
-const LocaleContext = createContext<{
-  locale: Locale;
-  setLocale: (locale: Locale) => void;
-} | null>(null);
+import { LocaleContext } from "./context";
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
   const [locale, setCurrentLocale] = useState<Locale>(getInitialLocale);
@@ -34,12 +36,4 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
       </IntlProvider>
     </LocaleContext.Provider>
   );
-}
-
-export function useAppLocale() {
-  const context = useContext(LocaleContext);
-  if (!context) {
-    throw new Error("useAppLocale must be used within LocaleProvider");
-  }
-  return context;
 }
